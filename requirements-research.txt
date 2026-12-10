@@ -1,0 +1,2 @@
+# Compatibility alias; use requirements-dev.txt for new setups.
+-r requirements-dev.txt

@@ -1,0 +1,85 @@
+# Python caches and build outputs
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.pyre/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Local environment and editor files
+.env
+.env.*
+!.env.example
+# Local notes and drafts
+/AGENTS.md
+/docs/PAPER_METRIC_HANDOFF.md
+/docs/paper_contributions.md
+/docs/research_archive.md
+/docs/*_HANDOFF.md
+/docs/*_PROMPT.md
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+tmp/
+temp/
+
+# Large local media inputs
+example/
+reports/
+/data/
+/paper/
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+
+# Model checkpoints and generated model artifacts
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+checkpoints/
+weights/
+models/
+/model_zoo/
+
+# Generated SAM2 tracking outputs
+sam2_object_video_output/
+sam2_ball_video_output/
+*_output/
+output/
+outputs/
+frames/
+masks/
+overlay_frames/
+init_prompt.jpg
+tracked_overlay.mp4
+trajectory.csv
+trajectory.json
+x_vs_time.png
+y_vs_time.png
+xy_trajectory.png

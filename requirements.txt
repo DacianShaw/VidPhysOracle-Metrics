@@ -1,0 +1,13 @@
+numpy
+opencv-python-headless
+torch
+matplotlib
+scipy
+pytorch-msssim
+lpips
+pillow
+
+# Optional runtime integrations. Install these only when using the related metrics.
+# sam2
+# cotracker
+# video-depth-anything

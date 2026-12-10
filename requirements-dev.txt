@@ -1,0 +1,5 @@
+# Development and verification dependencies (includes independent SSIM oracle).
+-r requirements.txt
+scikit-image
+pytest
+pyflakes
